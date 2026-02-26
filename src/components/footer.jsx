@@ -4,7 +4,10 @@ function Footer() {
 
     return (
         <>
-        <h1 class = "h1_footer">Rodapé</h1>
+        <div className='rd'>
+            <h1>Rodapé</h1>
+        </div>
+        
         </>
     )
     
